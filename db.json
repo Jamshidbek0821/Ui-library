@@ -1,0 +1,20 @@
+{
+  "students": [
+    {
+      "id": "7b8f",
+      "firstname": "Azizbek",
+      "lastname": "Azamov",
+      "age": "21",
+      "study": "TATU",
+      "region": "Tashkent"
+    },
+    {
+      "id": "996b",
+      "firstname": "Jamshidbek",
+      "lastname": "Akramov",
+      "age": "20",
+      "study": "Najot Ta'lim",
+      "region": "Farg'ona"
+    }
+  ]
+}
